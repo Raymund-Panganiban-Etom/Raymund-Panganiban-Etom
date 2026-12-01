@@ -1,59 +1,97 @@
-# 👋 Hi, I'm ETOM  
-
-Welcome to my GitHub profile!  
-I specialize in **Web Development** and **IoT Solutions**, blending creativity with technical expertise to build impactful projects.  
-
----
-
-## 🚀 Skills & Expertise  
-
-### 🌐 Web Development  
+<!-- Animated Wave Header -->
 <p align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50" height="50"><br>HTML5</td>
-      <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50" height="50"><br>CSS3</td>
-      <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50"><br>JavaScript</td>
-      <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="50" height="50"><br>PHP</td>
-    </tr>
-  </table>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Hi,%20I'm%20ETOM&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20IoT%20Solutions%20Builder&descAlignY=62&descSize=20" width="100%" />
 </p>
 
-### 🤖 IoT & Embedded Systems  
+<!-- Animated Typing Subtitle -->
 <p align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="50" height="50"><br>Arduino</td>
-      <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50"><br>Python</td>
-    </tr>
-  </table>
+  <a href="https://github.com/Raymund-Panganiban-Etom">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Responsive+%26+Dynamic+Web+Apps;Engineering+Smart+IoT+%26+Embedded+Systems;Bridging+Hardware+%26+Software+in+Real-Time;Always+Exploring+Web+%2B+IoT+Convergence" alt="Typing SVG" />
+  </a>
 </p>
 
+<!-- Profile Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Raymund-Panganiban-Etom&label=Profile%20Views&color=00d4ff&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/Raymund-Panganiban-Etom?tab=followers">
+    <img src="https://img.shields.io/github/followers/Raymund-Panganiban-Etom?label=Followers&style=for-the-badge&color=2C5364" alt="GitHub Followers" />
+  </a>
+</p>
 
 ---
 
-## 📈 What I Do  
-- Develop **responsive and dynamic websites** using HTML, CSS, JavaScript, and PHP  
-- Build **IoT projects** with Arduino, ESP32, and Python  
-- Integrate hardware and software for **real-time applications**  
-- Innovate at the intersection of **Web + IoT convergence**  
+## 👨‍💻 About Me
+
+Welcome to my GitHub profile! I specialize in **Web Development** and **IoT Solutions**, blending clean software design with embedded hardware to build practical, real-time systems.
+
+- 🌐 **Web Development:** Building responsive, dynamic web applications with HTML5, CSS3, JavaScript, and PHP.
+- 🤖 **IoT & Embedded Systems:** Prototyping connected hardware using Arduino, ESP32, and Python.
+- ⚡ **Web + IoT Convergence:** Connecting physical sensors and microcontrollers to live web dashboards.
 
 ---
 
-## 📂 Featured Projects  
-- 🌐 **Smart Web Applications** – Combining modern UI with robust backend logic  
-- 🔌 **IoT Monitoring Systems** – Real-time data collection and visualization  
-- ⚡ **Hybrid Solutions** – Bridging web platforms with embedded devices  
+## 🚀 Tech Stack & Tools
 
-*(Explore my repositories for more!)*  
+### 🌐 Web Development
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,php" alt="Web Development Stack" />
+  </a>
+</p>
+
+### 🤖 IoT & Embedded Systems
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=arduino,python,cpp" alt="IoT Stack" />
+  </a>
+  <br /><br />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/IoT_Systems-00D4FF?style=for-the-badge&logo=icloud&logoColor=black" alt="IoT Systems" />
+</p>
 
 ---
 
-## 📫 Connect With Me  
-- 💼 [GitHub Profile](https://github.com/Raymund-Panganiban-Etom)  
-- 🌐 Portfolio: *Coming Soon*  
+## 📂 Featured Focus Areas
+
+| Category | What I Build | Core Focus |
+| :--- | :--- | :--- |
+| 🌐 **Smart Web Applications** | Full-stack dashboards and web tools | Modern UI paired with reliable PHP/JS backend logic |
+| 🔌 **IoT Monitoring Systems** | Sensor networks and automated controllers | Real-time telemetry, data logging, and visualization |
+| ⚡ **Hybrid Solutions** | Web-controlled embedded devices | Seamless communication between hardware and browsers |
+
+*Explore my pinned repositories below to see these in action.*
 
 ---
 
-⭐️ *Feel free to explore my repositories and collaborate on exciting projects!*  
+## 📊 GitHub Analytics
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raymund-Panganiban-Etom&show_icons=true&theme=tokyonight&hide_border=true" alt="ETOM GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raymund-Panganiban-Etom&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Raymund-Panganiban-Etom&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Raymund-Panganiban-Etom">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-2C5364?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio Coming Soon" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐️ <i>Feel free to explore my repositories and collaborate on exciting projects!</i>
+</p>
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" />
+</p>
