@@ -1,6 +1,6 @@
 <!-- Compact Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=115&section=header&text=Hi,%20I'm%20ETOM&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Web%20Developer%20%7C%20IoT%20Solutions%20Builder&descAlignY=66&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=115&section=header&text=Hi,%20I'm%20RAYMUND&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Web%20Developer%20%7C%20IoT%20Solutions%20Builder&descAlignY=66&descSize=16" width="100%" />
 </p>
 
 <!-- Typing Subtitle + Inline Badges -->
